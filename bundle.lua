@@ -1,12 +1,3 @@
---[[ ==================================================================
-	Vape v4 · 汉化单文件打包版 (bundle.lua)
-	内含：中文界面 guis/new.lua + 66 个中文模块 games/universal.lua
-	+ 基础库，已去水印。汉化作者：SKYQWE
-	用法：loadstring(game:HttpGet('你的托管地址/bundle.lua'))()
-	首次运行会把这些文件写入执行器工作区，之后走与原版相同的加载流程。
-	（图标/游戏专属模块仍需网络从 GitHub 按需下载，与原版一致）
-	================================================================== ]]
-
 repeat task.wait() until game:IsLoaded()
 
 local isfile = isfile or function(f)
